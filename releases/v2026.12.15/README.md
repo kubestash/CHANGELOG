@@ -52,3 +52,11 @@
 
 
 
+## [kubestash/volume-snapshotter](https://github.com/kubestash/volume-snapshotter)
+
+### [v0.32.0](https://github.com/kubestash/volume-snapshotter/releases/tag/v0.32.0)
+
+- [3d499464](https://github.com/kubestash/volume-snapshotter/commit/3d499464) Prepare for release v0.32.0 (#89)
+
+
+
