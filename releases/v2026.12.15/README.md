@@ -28,6 +28,13 @@
 
 
 
+## [kubestash/kubestash](https://github.com/kubestash/kubestash)
+
+### [v0.33.0](https://github.com/kubestash/kubestash/releases/tag/v0.33.0)
+
+
+
+
 ## [kubestash/manifest](https://github.com/kubestash/manifest)
 
 ### [v0.25.0](https://github.com/kubestash/manifest/releases/tag/v0.25.0)
