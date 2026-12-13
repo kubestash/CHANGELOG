@@ -12,3 +12,11 @@
 
 
 
+## [kubestash/cli](https://github.com/kubestash/cli)
+
+### [v0.32.0](https://github.com/kubestash/cli/releases/tag/v0.32.0)
+
+- [2360c92c](https://github.com/kubestash/cli/commit/2360c92c) Prepare for release v0.32.0 (#123)
+
+
+
