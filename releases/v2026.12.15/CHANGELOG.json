@@ -1,0 +1,189 @@
+{
+  "product_line": "KubeStash",
+  "release": "v2026.12.15",
+  "release_date": "2026-12-13T14:25:48.562939277Z",
+  "release_project_url": "https://github.com/kubestash/CHANGELOG",
+  "docs_url": "https://kubestash.com/docs/v2026.12.15",
+  "kubernetes_version": "1.28+",
+  "projects": [
+    {
+      "url": "github.com/kubestash/apimachinery",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": [
+            {
+              "SHA": "f275ee19",
+              "Subject": "Update Go dependencies (#282)"
+            },
+            {
+              "SHA": "29fa4f83",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#280)"
+            },
+            {
+              "SHA": "71311684",
+              "Subject": "Add Oracle Manifest Restore (#279)"
+            },
+            {
+              "SHA": "3e8cfc3e",
+              "Subject": "Add Object Lock (WORM) support to BackupStorage (#268)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/cli",
+      "releases": [
+        {
+          "tag": "v0.32.0",
+          "commits": [
+            {
+              "SHA": "2360c92c",
+              "Subject": "Prepare for release v0.32.0 (#123)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/docs",
+      "releases": [
+        {
+          "tag": "v2026.12.15",
+          "commits": [
+            {
+              "SHA": "ce98cf7",
+              "Subject": "Prepare for release v2026.12.15 (#108)"
+            },
+            {
+              "SHA": "197f3c9",
+              "Subject": "Kubevirt backup-restore and archiver  doc (#106)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/installer",
+      "releases": [
+        {
+          "tag": "v2026.12.15",
+          "commits": [
+            {
+              "SHA": "6cd38474",
+              "Subject": "Prepare for release v2026.12.15 (#426)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/kubedump",
+      "releases": [
+        {
+          "tag": "v0.32.0",
+          "commits": [
+            {
+              "SHA": "30990a71",
+              "Subject": "Prepare for release v0.32.0 (#113)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/kubestash",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": null
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/manifest",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "b074ca1e",
+              "Subject": "Prepare for release v0.25.0 (#88)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/pvc",
+      "releases": [
+        {
+          "tag": "v0.32.0",
+          "commits": [
+            {
+              "SHA": "67f46dfd",
+              "Subject": "Prepare for release v0.32.0 (#109)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/ui-server",
+      "releases": [
+        {
+          "tag": "v0.5.0",
+          "commits": [
+            {
+              "SHA": "9803773",
+              "Subject": "Prepare for release v0.5.0 (#16)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/vault",
+      "releases": [
+        {
+          "tag": "v0.7.0",
+          "commits": [
+            {
+              "SHA": "8b7f488",
+              "Subject": "Prepare for release v0.7.0 (#25)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/volume-snapshotter",
+      "releases": [
+        {
+          "tag": "v0.32.0",
+          "commits": [
+            {
+              "SHA": "3d499464",
+              "Subject": "Prepare for release v0.32.0 (#89)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/workload",
+      "releases": [
+        {
+          "tag": "v0.32.0",
+          "commits": [
+            {
+              "SHA": "b41bdca3",
+              "Subject": "Prepare for release v0.32.0 (#121)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
