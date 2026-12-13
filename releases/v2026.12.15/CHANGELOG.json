@@ -1,0 +1,36 @@
+{
+  "product_line": "KubeStash",
+  "release": "v2026.12.15",
+  "release_date": "2026-12-13T08:45:26.782532154Z",
+  "release_project_url": "https://github.com/kubestash/CHANGELOG",
+  "docs_url": "https://kubestash.com/docs/v2026.12.15",
+  "kubernetes_version": "1.28+",
+  "projects": [
+    {
+      "url": "github.com/kubestash/apimachinery",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": [
+            {
+              "SHA": "f275ee19",
+              "Subject": "Update Go dependencies (#282)"
+            },
+            {
+              "SHA": "29fa4f83",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#280)"
+            },
+            {
+              "SHA": "71311684",
+              "Subject": "Add Oracle Manifest Restore (#279)"
+            },
+            {
+              "SHA": "3e8cfc3e",
+              "Subject": "Add Object Lock (WORM) support to BackupStorage (#268)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# KubeStash v2026.12.15 (2026-12-13)
+
+
+## [kubestash/apimachinery](https://github.com/kubestash/apimachinery)
+
+### [v0.33.0](https://github.com/kubestash/apimachinery/releases/tag/v0.33.0)
+
+- [f275ee19](https://github.com/kubestash/apimachinery/commit/f275ee19) Update Go dependencies (#282)
+- [29fa4f83](https://github.com/kubestash/apimachinery/commit/29fa4f83) Use Go 1.27, k8s 1.37 & debian:13 (#280)
+- [71311684](https://github.com/kubestash/apimachinery/commit/71311684) Add Oracle Manifest Restore (#279)
+- [3e8cfc3e](https://github.com/kubestash/apimachinery/commit/3e8cfc3e) Add Object Lock (WORM) support to BackupStorage (#268)
+
+
+
