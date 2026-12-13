@@ -20,6 +20,15 @@
 
 
 
+## [kubestash/docs](https://github.com/kubestash/docs)
+
+### [v2026.12.15](https://github.com/kubestash/docs/releases/tag/v2026.12.15)
+
+- [ce98cf7](https://github.com/kubestash/docs/commit/ce98cf7) Prepare for release v2026.12.15 (#108)
+- [197f3c9](https://github.com/kubestash/docs/commit/197f3c9) Kubevirt backup-restore and archiver  doc (#106)
+
+
+
 ## [kubestash/installer](https://github.com/kubestash/installer)
 
 ### [v2026.12.15](https://github.com/kubestash/installer/releases/tag/v2026.12.15)

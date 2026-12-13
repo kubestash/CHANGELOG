@@ -1,7 +1,7 @@
 {
   "product_line": "KubeStash",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T14:05:21.061684364Z",
+  "release_date": "2026-12-13T14:25:48.562939277Z",
   "release_project_url": "https://github.com/kubestash/CHANGELOG",
   "docs_url": "https://kubestash.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -41,6 +41,24 @@
             {
               "SHA": "2360c92c",
               "Subject": "Prepare for release v0.32.0 (#123)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/docs",
+      "releases": [
+        {
+          "tag": "v2026.12.15",
+          "commits": [
+            {
+              "SHA": "ce98cf7",
+              "Subject": "Prepare for release v2026.12.15 (#108)"
+            },
+            {
+              "SHA": "197f3c9",
+              "Subject": "Kubevirt backup-restore and archiver  doc (#106)"
             }
           ]
         }
