@@ -60,3 +60,11 @@
 
 
 
+## [kubestash/workload](https://github.com/kubestash/workload)
+
+### [v0.32.0](https://github.com/kubestash/workload/releases/tag/v0.32.0)
+
+- [b41bdca3](https://github.com/kubestash/workload/commit/b41bdca3) Prepare for release v0.32.0 (#121)
+
+
+

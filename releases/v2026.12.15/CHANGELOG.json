@@ -1,7 +1,7 @@
 {
   "product_line": "KubeStash",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T08:52:32.467501067Z",
+  "release_date": "2026-12-13T08:53:13.398071443Z",
   "release_project_url": "https://github.com/kubestash/CHANGELOG",
   "docs_url": "https://kubestash.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -111,6 +111,20 @@
             {
               "SHA": "3d499464",
               "Subject": "Prepare for release v0.32.0 (#89)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubestash/workload",
+      "releases": [
+        {
+          "tag": "v0.32.0",
+          "commits": [
+            {
+              "SHA": "b41bdca3",
+              "Subject": "Prepare for release v0.32.0 (#121)"
             }
           ]
         }
