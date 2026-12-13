@@ -20,6 +20,14 @@
 
 
 
+## [kubestash/kubedump](https://github.com/kubestash/kubedump)
+
+### [v0.32.0](https://github.com/kubestash/kubedump/releases/tag/v0.32.0)
+
+- [30990a71](https://github.com/kubestash/kubedump/commit/30990a71) Prepare for release v0.32.0 (#113)
+
+
+
 ## [kubestash/pvc](https://github.com/kubestash/pvc)
 
 ### [v0.32.0](https://github.com/kubestash/pvc/releases/tag/v0.32.0)
