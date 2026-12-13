@@ -28,3 +28,11 @@
 
 
 
+## [kubestash/vault](https://github.com/kubestash/vault)
+
+### [v0.7.0](https://github.com/kubestash/vault/releases/tag/v0.7.0)
+
+- [8b7f488](https://github.com/kubestash/vault/commit/8b7f488) Prepare for release v0.7.0 (#25)
+
+
+
