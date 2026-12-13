@@ -28,6 +28,14 @@
 
 
 
+## [kubestash/manifest](https://github.com/kubestash/manifest)
+
+### [v0.25.0](https://github.com/kubestash/manifest/releases/tag/v0.25.0)
+
+- [b074ca1e](https://github.com/kubestash/manifest/commit/b074ca1e) Prepare for release v0.25.0 (#88)
+
+
+
 ## [kubestash/pvc](https://github.com/kubestash/pvc)
 
 ### [v0.32.0](https://github.com/kubestash/pvc/releases/tag/v0.32.0)
