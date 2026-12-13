@@ -51,6 +51,14 @@
 
 
 
+## [kubestash/ui-server](https://github.com/kubestash/ui-server)
+
+### [v0.5.0](https://github.com/kubestash/ui-server/releases/tag/v0.5.0)
+
+- [9803773](https://github.com/kubestash/ui-server/commit/9803773) Prepare for release v0.5.0 (#16)
+
+
+
 ## [kubestash/vault](https://github.com/kubestash/vault)
 
 ### [v0.7.0](https://github.com/kubestash/vault/releases/tag/v0.7.0)
