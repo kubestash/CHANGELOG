@@ -20,6 +20,14 @@
 
 
 
+## [kubestash/installer](https://github.com/kubestash/installer)
+
+### [v2026.12.15](https://github.com/kubestash/installer/releases/tag/v2026.12.15)
+
+- [6cd38474](https://github.com/kubestash/installer/commit/6cd38474) Prepare for release v2026.12.15 (#426)
+
+
+
 ## [kubestash/kubedump](https://github.com/kubestash/kubedump)
 
 ### [v0.32.0](https://github.com/kubestash/kubedump/releases/tag/v0.32.0)
