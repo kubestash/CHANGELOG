@@ -20,3 +20,11 @@
 
 
 
+## [kubestash/pvc](https://github.com/kubestash/pvc)
+
+### [v0.32.0](https://github.com/kubestash/pvc/releases/tag/v0.32.0)
+
+- [67f46dfd](https://github.com/kubestash/pvc/commit/67f46dfd) Prepare for release v0.32.0 (#109)
+
+
+
